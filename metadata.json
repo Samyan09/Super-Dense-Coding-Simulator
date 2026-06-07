@@ -1,0 +1,6 @@
+{
+  "name": "Superdense Coding Simulator",
+  "description": "An interactive, beautifully animated quantum superdense coding simulator with visual circuit tracing, a 3D Bloch sphere vector, and interactive explanation slides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
